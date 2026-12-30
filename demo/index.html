@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clinic Token Queue demo</title>
+<meta name="description" content="A free clinic token queue demo: phone tokens, reception walk-ins, doctor call next, waiting room TV and owner report.">
+<meta name="theme-color" content="#0f5f66">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar" id="topbar">
+  <a class="brand" href="#/take" aria-label="Clinic Token Queue, patient screen">
+    <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M8 11a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2a2.5 2.5 0 0 0 0 5v2a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2v-2a2.5 2.5 0 0 0 0-5z" fill="#fff"/><path d="M13 15.5h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <span>Clinic Token Queue</span>
+  </a>
+  <nav class="nav" aria-label="Screens">
+    <a href="#/take" data-nav="take">Patient</a>
+    <a href="#/reception" data-nav="reception">Reception</a>
+    <a href="#/doctor" data-nav="doctor">Doctor</a>
+    <a href="#/tv" data-nav="tv">Waiting room TV</a>
+    <a href="#/owner" data-nav="owner">Owner</a>
+    <a href="#/settings" data-nav="settings">Settings</a>
+  </nav>
+  <div class="topbar-end">
+    <span class="sample" title="All names and numbers are made up">Sample data</span>
+    <button type="button" class="btn-link" id="reset-demo">Reset<span class="hide-sm"> demo</span></button>
+  </div>
+</header>
+<main id="main" tabindex="-1"></main>
+<div id="print-area" aria-hidden="true"></div>
+</body>
+</html>

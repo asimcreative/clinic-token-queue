@@ -1,0 +1,31 @@
+# Clinic Token Queue
+
+> Clinic Token Queue is a free, open-source token system for clinics that lets patients take a number on their phone, lets the doctor call the next patient and shows and reads out the number on a waiting room TV. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+- [Live demo](https://asimcreative.github.io/clinic-token-queue/)
+- [Patient phone](https://asimcreative.github.io/clinic-token-queue/demo/#/take): Patients choose a doctor, take a token and watch their place in line and the estimated wait.
+- [Reception desk](https://asimcreative.github.io/clinic-token-queue/demo/#/reception): Add walk-ins, mark emergencies, take fees in cash or by bank transfer, fix mistakes and print token slips.
+- [Doctor room](https://asimcreative.github.io/clinic-token-queue/demo/#/doctor): The patient in the room, a big call-next button, call again, no-show and the line with the reason for each place.
+- [Waiting room TV](https://asimcreative.github.io/clinic-token-queue/demo/#/tv): The number in each room and who is next, with a chime and a spoken call-out and a QR code to take a token.
+- [Owner report](https://asimcreative.github.io/clinic-token-queue/demo/#/owner): Daily counts, average and longest wait, visit times, fees, tokens by hour, each doctor and the last seven days.
+- [Settings and rules](https://asimcreative.github.io/clinic-token-queue/demo/#/settings): Fair ordering rules such as emergency first, priority groups, doctors, rooms, fees and the call-out words.
+- [Demo video](https://asimcreative.github.io/clinic-token-queue/docs/demo.mp4)
+- [Source code](https://github.com/asimcreative/clinic-token-queue)
+
+## Features
+
+- Tokens on the phone: Patients scan a QR code, pick a doctor and get a number with their place in line and an estimated wait.
+- Walk-ins at reception: Reception gives tokens to patients without a phone, marks emergencies and can print a small token slip.
+- One-tap call next: The doctor finishes the visit and calls the next patient with one button, with call again and no-show buttons too.
+- Waiting room TV: A large display of the number in each room and who is next, with a chime and a spoken call-out after you turn sound on.
+- Fair ordering rules: The clinic chooses emergency first, priority groups and their order, a fair turn for standard patients and where no-shows go back.
+- Reason for every place: Reception and doctor screens show why each patient is where they are, such as Emergency first or Fair turn.
+- Live sync between screens: A change on one screen shows on the others within a second, with no server.
+- Fees in cash or bank: Reception marks each fee as paid in cash or by bank transfer, and the currency is set in Settings.
+- Owner report: Tokens issued, patients seen, no-shows, average and longest wait, visit time, fees, tokens by hour and the last seven days.
+- CSV and print: Download the day's tokens as a CSV file or print the report, a token slip or a QR poster for the counter.
+- Names stay off the TV: The waiting room screen shows and reads out token numbers and rooms only, never patient names.
+
+## Limits
+
+This is a demo with no server, so data is kept in one browser and a patient's phone does not share tokens with the reception computer. There are no SMS or WhatsApp alerts, no staff accounts, no online payments and no backups. Wait times are estimates from today's average visit time. The spoken call-out uses the voices your browser has. It is a queue and record-keeping tool only: it does not give medical advice or a diagnosis. Staff decide who is an emergency, and the clinic sets its own priority rules.

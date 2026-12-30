@@ -1,0 +1,146 @@
+{
+  "name": "clinic-token-queue",
+  "title": "Clinic Token Queue",
+  "headline": "clinic token queue system with phone tokens, a waiting room tv display, doctor call next and fair priority rules",
+  "description": "Clinic token queue system: phone tokens, TV display, doctor call next",
+  "intro": "Clinic Token Queue is a free, open-source token system for clinics that lets patients take a number on their phone, lets the doctor call the next patient and shows and reads out the number on a waiting room TV. It runs in the browser with sample data, so you can try every screen without creating an account.",
+  "audience": "It is for small clinics, family doctors, child and skin specialists, labs and diagnostic centres that still call patients by shouting names or by paper slips. Reception gets one screen for walk-ins and fees, each doctor gets a call-next button, patients see their place in line on their phone, and the owner gets daily counts and real waiting times. Developers get a clean starting point in plain JavaScript that they can extend for a client.",
+  "accent": "#0f5f66",
+  "topics": [
+    "clinic",
+    "token-system",
+    "queue-management",
+    "queue-system",
+    "waiting-room",
+    "patient-queue",
+    "clinic-management",
+    "healthcare",
+    "digital-signage",
+    "qr-code",
+    "text-to-speech",
+    "open-source",
+    "javascript",
+    "demo",
+    "small-business",
+    "pakistan",
+    "localstorage",
+    "no-backend"
+  ],
+  "screens": [
+    {
+      "name": "Patient phone",
+      "path": "demo/#/take",
+      "text": "Patients choose a doctor, take a token and watch their place in line and the estimated wait.",
+      "shot": "2-your-token.png"
+    },
+    {
+      "name": "Reception desk",
+      "path": "demo/#/reception",
+      "text": "Add walk-ins, mark emergencies, take fees in cash or by bank transfer, fix mistakes and print token slips.",
+      "shot": "3-reception.png"
+    },
+    {
+      "name": "Doctor room",
+      "path": "demo/#/doctor",
+      "text": "The patient in the room, a big call-next button, call again, no-show and the line with the reason for each place.",
+      "shot": "4-doctor.png"
+    },
+    {
+      "name": "Waiting room TV",
+      "path": "demo/#/tv",
+      "text": "The number in each room and who is next, with a chime and a spoken call-out and a QR code to take a token.",
+      "shot": "5-waiting-room-tv.png"
+    },
+    {
+      "name": "Owner report",
+      "path": "demo/#/owner",
+      "text": "Daily counts, average and longest wait, visit times, fees, tokens by hour, each doctor and the last seven days.",
+      "shot": "6-owner-report.png"
+    },
+    {
+      "name": "Settings and rules",
+      "path": "demo/#/settings",
+      "text": "Fair ordering rules such as emergency first, priority groups, doctors, rooms, fees and the call-out words.",
+      "shot": "7-fair-rules.png"
+    }
+  ],
+  "tip": "Open the patient, reception, doctor and TV screens in separate windows of the same browser, side by side, then take a token and press call next.",
+  "features": [
+    {
+      "title": "Tokens on the phone",
+      "text": "Patients scan a QR code, pick a doctor and get a number with their place in line and an estimated wait."
+    },
+    {
+      "title": "Walk-ins at reception",
+      "text": "Reception gives tokens to patients without a phone, marks emergencies and can print a small token slip."
+    },
+    {
+      "title": "One-tap call next",
+      "text": "The doctor finishes the visit and calls the next patient with one button, with call again and no-show buttons too."
+    },
+    {
+      "title": "Waiting room TV",
+      "text": "A large display of the number in each room and who is next, with a chime and a spoken call-out after you turn sound on."
+    },
+    {
+      "title": "Fair ordering rules",
+      "text": "The clinic chooses emergency first, priority groups and their order, a fair turn for standard patients and where no-shows go back."
+    },
+    {
+      "title": "Reason for every place",
+      "text": "Reception and doctor screens show why each patient is where they are, such as Emergency first or Fair turn."
+    },
+    {
+      "title": "Live sync between screens",
+      "text": "A change on one screen shows on the others within a second, with no server."
+    },
+    {
+      "title": "Fees in cash or bank",
+      "text": "Reception marks each fee as paid in cash or by bank transfer, and the currency is set in Settings."
+    },
+    {
+      "title": "Owner report",
+      "text": "Tokens issued, patients seen, no-shows, average and longest wait, visit time, fees, tokens by hour and the last seven days."
+    },
+    {
+      "title": "CSV and print",
+      "text": "Download the day's tokens as a CSV file or print the report, a token slip or a QR poster for the counter."
+    },
+    {
+      "title": "Names stay off the TV",
+      "text": "The waiting room screen shows and reads out token numbers and rooms only, never patient names."
+    }
+  ],
+  "howItWorks": [
+    "The clinic sets its doctors, rooms, fees and ordering rules in Settings.",
+    "Patients scan the QR code on the TV or the counter and take a token on their phone, or reception adds them as walk-ins.",
+    "The app puts each doctor's line in order using the clinic's rules and shows the reason for each place.",
+    "The doctor presses call next. The TV shows the number, plays a chime and reads it out, and the patient's phone says it is their turn.",
+    "Reception marks fees as paid, handles no-shows and cancellations, and the owner reads the daily report."
+  ],
+  "faq": [
+    {
+      "q": "How does a clinic token queue system work?",
+      "a": "Each patient gets a number for a doctor. The doctor calls the next number from a screen, and a TV in the waiting room shows and announces it, so nobody has to shout names or stand at the door."
+    },
+    {
+      "q": "Can emergency patients go before others?",
+      "a": "Yes. Reception marks a patient as Emergency and, with the default rules, they go first. The clinic can also give priority to groups such as senior citizens and set a fair turn so standard patients are not skipped for too long."
+    },
+    {
+      "q": "Can patients take a token from their phone?",
+      "a": "Yes. The TV and a printable poster show a QR code that opens the take-a-token page. In this demo the data stays in one browser, so a real phone and the reception laptop do not share tokens until you add a server."
+    },
+    {
+      "q": "Does the waiting room TV read out the number?",
+      "a": "Yes, after someone taps Turn on sound on the TV. It plays a chime and uses the browser's built-in speech, so the voice depends on the device. The words can be changed in Settings."
+    },
+    {
+      "q": "Does this app give medical advice?",
+      "a": "No. It only keeps the queue and the visit records. It does not ask about symptoms and does not give any medical advice."
+    }
+  ],
+  "customize": "`demo/data.js` (clinic name, doctors, rooms, fees, priority groups, default rules and sample patients). Queue rules are in `demo/queue.js` and the look is in `demo/styles.css`.",
+  "limits": "This is a demo with no server, so data is kept in one browser and a patient's phone does not share tokens with the reception computer. There are no SMS or WhatsApp alerts, no staff accounts, no online payments and no backups. Wait times are estimates from today's average visit time. The spoken call-out uses the voices your browser has. It is a queue and record-keeping tool only: it does not give medical advice or a diagnosis. Staff decide who is an emergency, and the clinic sets its own priority rules.",
+  "videoDate": "2026-12-30"
+}

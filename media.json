@@ -1,0 +1,372 @@
+{
+  "shots": [
+    {
+      "file": "1-take-token.png",
+      "caption": "Patients pick a doctor and take a token on their phone",
+      "device": "phone",
+      "path": "demo/#/take",
+      "steps": [
+        {
+          "click": "text=Dr. Sana Malik"
+        },
+        {
+          "fill": [
+            "#p-name",
+            "Hina Riaz"
+          ]
+        },
+        {
+          "fill": [
+            "#p-phone",
+            "0300-0000999"
+          ]
+        },
+        {
+          "eval": "window.scrollTo(0, 0)"
+        }
+      ]
+    },
+    {
+      "file": "2-your-token.png",
+      "caption": "Their phone shows the token, the place in line and the wait",
+      "device": "phone",
+      "path": "demo/#/take",
+      "steps": [
+        {
+          "click": "text=Dr. Farah Siddiqui"
+        },
+        {
+          "fill": [
+            "#p-name",
+            "Hina Riaz"
+          ]
+        },
+        {
+          "click": "#get-token"
+        },
+        {
+          "wait": 500
+        }
+      ]
+    },
+    {
+      "file": "3-reception.png",
+      "caption": "Reception adds walk-ins, marks emergencies and takes fees",
+      "device": "desktop",
+      "path": "demo/#/reception",
+      "steps": [
+        {
+          "fill": [
+            "#w-name",
+            "Nasir Iqbal"
+          ]
+        },
+        {
+          "select": [
+            "#w-group",
+            "emergency"
+          ]
+        },
+        {
+          "select": [
+            "#w-paid",
+            "cash"
+          ]
+        },
+        {
+          "click": "#add-walkin"
+        },
+        {
+          "wait": 2600
+        },
+        {
+          "eval": "document.activeElement.blur()"
+        }
+      ]
+    },
+    {
+      "file": "4-doctor.png",
+      "caption": "The doctor calls the next patient with one tap",
+      "device": "tablet",
+      "path": "demo/#/doctor?d=d2",
+      "steps": []
+    },
+    {
+      "file": "5-waiting-room-tv.png",
+      "caption": "The waiting room TV shows each room and who is next",
+      "device": "desktop",
+      "path": "demo/#/tv",
+      "steps": []
+    },
+    {
+      "file": "6-owner-report.png",
+      "caption": "The owner sees daily counts, waiting times and fees",
+      "device": "desktop",
+      "path": "demo/#/owner",
+      "steps": []
+    },
+    {
+      "file": "7-fair-rules.png",
+      "caption": "The clinic sets fair ordering rules, such as emergency first",
+      "device": "desktop",
+      "path": "demo/#/settings",
+      "steps": [
+        {
+          "select": [
+            "#rule-fair",
+            "1"
+          ]
+        },
+        {
+          "wait": 2800
+        }
+      ]
+    },
+    {
+      "file": "8-your-turn.png",
+      "caption": "The phone says when it is the patient's turn",
+      "device": "phone",
+      "path": "demo/#/take",
+      "steps": [
+        {
+          "click": "text=Dr. Sana Malik"
+        },
+        {
+          "fill": [
+            "#p-name",
+            "Hina Riaz"
+          ]
+        },
+        {
+          "click": "#get-token"
+        },
+        {
+          "goto": "demo/#/doctor?d=d1"
+        },
+        {
+          "click": "#call-next"
+        },
+        {
+          "wait": 300
+        },
+        {
+          "click": "#call-next"
+        },
+        {
+          "wait": 300
+        },
+        {
+          "goto": "demo/#/my"
+        },
+        {
+          "wait": 500
+        }
+      ]
+    }
+  ],
+  "social": "2-your-token.png",
+  "video": {
+    "title": "Clinic Token Queue",
+    "subtitle": "Phone tokens, call next and a waiting room TV",
+    "scenes": [
+      {
+        "caption": "Take a token on your phone",
+        "device": "phone",
+        "path": "demo/#/take",
+        "steps": [
+          {
+            "click": "text=Dr. Sana Malik",
+            "after": 600
+          },
+          {
+            "type": [
+              "#p-name",
+              "Hina Riaz"
+            ],
+            "after": 400
+          },
+          {
+            "click": "#get-token",
+            "after": 700
+          }
+        ],
+        "hold": 1500
+      },
+      {
+        "caption": "Reception adds an emergency",
+        "panes": [
+          {
+            "id": "desk",
+            "device": "tablet",
+            "path": "demo/#/reception",
+            "label": "Reception"
+          },
+          {
+            "id": "phone",
+            "device": "phone",
+            "path": "demo/#/my",
+            "label": "Hina's phone"
+          }
+        ],
+        "steps": [
+          {
+            "frame": "desk",
+            "type": [
+              "#w-name",
+              "Nasir Iqbal"
+            ],
+            "after": 400
+          },
+          {
+            "frame": "desk",
+            "select": [
+              "#w-group",
+              "emergency"
+            ],
+            "after": 700
+          },
+          {
+            "frame": "desk",
+            "click": "#add-walkin",
+            "after": 500
+          },
+          {
+            "frame": "phone",
+            "wait": 1200
+          }
+        ],
+        "hold": 1500
+      },
+      {
+        "caption": "The doctor calls the next patient",
+        "panes": [
+          {
+            "id": "doctor",
+            "device": "phone",
+            "path": "demo/#/doctor?d=d1",
+            "label": "Doctor, Room 1"
+          },
+          {
+            "id": "tv",
+            "device": "desktop",
+            "path": "demo/#/tv",
+            "label": "Waiting room TV"
+          }
+        ],
+        "steps": [
+          {
+            "frame": "doctor",
+            "wait": 600
+          },
+          {
+            "frame": "doctor",
+            "click": "#call-next",
+            "after": 400
+          },
+          {
+            "frame": "tv",
+            "wait": 2200
+          }
+        ],
+        "hold": 800
+      },
+      {
+        "caption": "Your phone says it is your turn",
+        "panes": [
+          {
+            "id": "doctor",
+            "device": "phone",
+            "path": "demo/#/doctor?d=d1",
+            "label": "Doctor, Room 1"
+          },
+          {
+            "id": "phone",
+            "device": "phone",
+            "path": "demo/#/my",
+            "label": "Hina's phone"
+          }
+        ],
+        "steps": [
+          {
+            "frame": "doctor",
+            "wait": 500
+          },
+          {
+            "frame": "doctor",
+            "click": "#call-next",
+            "after": 1200
+          },
+          {
+            "frame": "doctor",
+            "click": "#call-next",
+            "after": 500
+          },
+          {
+            "frame": "phone",
+            "wait": 1200
+          }
+        ],
+        "hold": 1500
+      },
+      {
+        "caption": "Set fair rules, like emergency first",
+        "steps": [
+          {
+            "wait": 500,
+            "frame": "rules"
+          },
+          {
+            "select": [
+              "#rule-fair",
+              "2"
+            ],
+            "after": 1000,
+            "frame": "rules"
+          },
+          {
+            "click": "role=button[name=\"Move Pregnant up\"]",
+            "after": 1000,
+            "frame": "rules"
+          }
+        ],
+        "hold": 1200,
+        "panes": [
+          {
+            "id": "rules",
+            "device": "tablet",
+            "path": "demo/#/settings"
+          }
+        ]
+      },
+      {
+        "caption": "The owner sees counts and waits",
+        "steps": [
+          {
+            "wait": 900,
+            "frame": "report"
+          },
+          {
+            "scroll": 500,
+            "after": 1300,
+            "frame": "report"
+          },
+          {
+            "scroll": 600,
+            "after": 1300,
+            "frame": "report"
+          }
+        ],
+        "hold": 800,
+        "panes": [
+          {
+            "id": "report",
+            "device": "tablet",
+            "path": "demo/#/owner"
+          }
+        ]
+      }
+    ],
+    "introMs": 2200,
+    "outroMs": 3000
+  }
+}
